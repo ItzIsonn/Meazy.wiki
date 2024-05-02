@@ -1,7 +1,7 @@
 ## Начало
-- [Почему CMV?]()
-- [Установка]()
+- [Почему CMV?](https://github.com/ItzIsonn/CMV/wiki/Почему-CMV)
+- [Установка](https://github.com/ItzIsonn/CMV/wiki/Установка)
 
 ## Синтаксис
-- [Переменные]()
-- [Функции]()
+- [Переменные](https://github.com/ItzIsonn/CMV/wiki/Переменные)
+- [Функции](https://github.com/ItzIsonn/CMV/wiki/Функции)
