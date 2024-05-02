@@ -1,6 +1,6 @@
 ## Начало
 - [Почему CMV?](https://github.com/ItzIsonn/CMV/wiki/Почему-CMV%3F)
-- [Установка](https://github.com/ItzIsonn/CMV/wiki/Установка-и-использование)
+- [Установка и использование](https://github.com/ItzIsonn/CMV/wiki/Установка-и-использование)
 - [Известные ошибки](https://github.com/ItzIsonn/CMV/wiki/Известные-ошибки)
 
 ## Синтаксис
