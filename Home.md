@@ -10,4 +10,4 @@
 
 ## Полезные ссылки
 - [Репорт ошибок](https://github.com/ItzIsonn/CMV/issues)
-- [Вики](https://github.com/ItzIsonn/CMV/wiki)
+- [Код](https://github.com/ItzIsonn/CMV)
