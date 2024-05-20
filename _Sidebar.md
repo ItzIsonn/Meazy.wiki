@@ -8,4 +8,5 @@
 - [Основы](https://github.com/ItzIsonn/CMV/wiki/Основы)
 - [Переменные](https://github.com/ItzIsonn/CMV/wiki/Переменные)
 - [Условия](https://github.com/ItzIsonn/CMV/wiki/Условия)
+- [Цикл for](https://github.com/ItzIsonn/CMV/wiki/Цикл-for)
 - [Функции](https://github.com/ItzIsonn/CMV/wiki/Функции)
