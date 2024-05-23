@@ -7,6 +7,7 @@
   - [Переменные](https://github.com/ItzIsonn/CMV/wiki/Переменные)
   - [Условия](https://github.com/ItzIsonn/CMV/wiki/Условия)
   - [Цикл for](https://github.com/ItzIsonn/CMV/wiki/Цикл-for)
+  - [Цикл while](https://github.com/ItzIsonn/CMV/wiki/Цикл-while)
   - [Функции](https://github.com/ItzIsonn/CMV/wiki/Функции)
 - [Примеры кода](https://github.com/ItzIsonn/CMV/wiki/Примеры-кода)
 
