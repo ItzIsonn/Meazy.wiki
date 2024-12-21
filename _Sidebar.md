@@ -1,16 +1,16 @@
 ## Начало
-- [Почему CMV?](https://github.com/ItzIsonn/CMV/wiki/Почему-CMV%3F)
-- [Установка и использование](https://github.com/ItzIsonn/CMV/wiki/Установка-и-использование)
+- [Почему CMV?](https://github.com/ItzIsonn/Meazy/wiki/Почему-Meazy%3F)
+- [Установка и использование](https://github.com/ItzIsonn/Meazy/wiki/Установка-и-использование)
 
 ## Синтаксис
-- [Основы](https://github.com/ItzIsonn/CMV/wiki/Основы)
-  - [Переменные](https://github.com/ItzIsonn/CMV/wiki/Переменные)
-  - [Условия](https://github.com/ItzIsonn/CMV/wiki/Условия)
-  - [Цикл for](https://github.com/ItzIsonn/CMV/wiki/Цикл-for)
-  - [Цикл while](https://github.com/ItzIsonn/CMV/wiki/Цикл-while)
-  - [Функции](https://github.com/ItzIsonn/CMV/wiki/Функции)
-- [Примеры кода](https://github.com/ItzIsonn/CMV/wiki/Примеры-кода)
+- [Основы](https://github.com/ItzIsonn/Meazy/wiki/Основы)
+  - [Переменные](https://github.com/ItzIsonn/Meazy/wiki/Переменные)
+  - [Условия](https://github.com/ItzIsonn/Meazy/wiki/Условия)
+  - [Цикл for](https://github.com/ItzIsonn/Meazy/wiki/Цикл-for)
+  - [Цикл while](https://github.com/ItzIsonn/Meazy/wiki/Цикл-while)
+  - [Функции](https://github.com/ItzIsonn/Meazy/wiki/Функции)
+- [Примеры кода](https://github.com/ItzIsonn/Meazy/wiki/Примеры-кода)
 
 ## Ошибки
-- [Известные ошибки](https://github.com/ItzIsonn/CMV/wiki/Известные-ошибки)
-- [Чтение ошибок](https://github.com/ItzIsonn/CMV/wiki/Чтение-ошибок)
+- [Известные ошибки](https://github.com/ItzIsonn/Meazy/wiki/Известные-ошибки)
+- [Чтение ошибок](https://github.com/ItzIsonn/Meazy/wiki/Чтение-ошибок)
