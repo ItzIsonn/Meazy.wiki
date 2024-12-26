@@ -1,7 +1,7 @@
 ## Обычный цикл
 ```
 for (INIT, TERMINATION, INCREMENT) {
-  BODY
+    BODY
 }
 ```
 
@@ -14,7 +14,7 @@ for (INIT, TERMINATION, INCREMENT) {
 ## Цикл, проходящий через все элементы массива
 ```
 for (INIT in ARRAY) {
-  BODY
+    BODY
 }
 ```
 
