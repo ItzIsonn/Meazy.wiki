@@ -1,5 +1,5 @@
 ## Начало
-- [Почему CMV?](https://github.com/ItzIsonn/Meazy/wiki/Почему-Meazy%3F)
+- [Почему Meazy?](https://github.com/ItzIsonn/Meazy/wiki/Почему-Meazy%3F)
 - [Установка и использование](https://github.com/ItzIsonn/Meazy/wiki/Установка-и-использование)
 
 ## Синтаксис
