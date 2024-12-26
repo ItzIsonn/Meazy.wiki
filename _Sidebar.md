@@ -9,6 +9,8 @@
 - [Цикл for](https://github.com/ItzIsonn/Meazy/wiki/Цикл-for)
 - [Цикл while](https://github.com/ItzIsonn/Meazy/wiki/Цикл-while)
 - [Функции](https://github.com/ItzIsonn/Meazy/wiki/Функции)
+- [Классы](https://github.com/ItzIsonn/Meazy/wiki/Классы)
+  - [Конструкторы](https://github.com/ItzIsonn/Meazy/wiki/Конструкторы)
 - [Примеры кода](https://github.com/ItzIsonn/Meazy/wiki/Примеры-кода)
 
 ## Ошибки
