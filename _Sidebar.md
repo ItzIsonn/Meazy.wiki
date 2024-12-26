@@ -4,11 +4,11 @@
 
 ## Синтаксис
 - [Основы](https://github.com/ItzIsonn/Meazy/wiki/Основы)
-  - [Переменные](https://github.com/ItzIsonn/Meazy/wiki/Переменные)
-  - [Условия](https://github.com/ItzIsonn/Meazy/wiki/Условия)
-  - [Цикл for](https://github.com/ItzIsonn/Meazy/wiki/Цикл-for)
-  - [Цикл while](https://github.com/ItzIsonn/Meazy/wiki/Цикл-while)
-  - [Функции](https://github.com/ItzIsonn/Meazy/wiki/Функции)
+- [Переменные](https://github.com/ItzIsonn/Meazy/wiki/Переменные)
+- [Условия](https://github.com/ItzIsonn/Meazy/wiki/Условия)
+- [Цикл for](https://github.com/ItzIsonn/Meazy/wiki/Цикл-for)
+- [Цикл while](https://github.com/ItzIsonn/Meazy/wiki/Цикл-while)
+- [Функции](https://github.com/ItzIsonn/Meazy/wiki/Функции)
 - [Примеры кода](https://github.com/ItzIsonn/Meazy/wiki/Примеры-кода)
 
 ## Ошибки
