@@ -1,11 +1,8 @@
 ```
-while (EXPRESSION) {
+while (BOOLEAN) {
   BODY
 }
 ```
 
-> [!CAUTION]
-> `EXPRESSION` - обязательно логическое значение
-
-> [!NOTE]
-> Пока `EXPRESSION == true`, будет выполняться код, находящийся в `BODY`
+- `BOOLEAN` - значение типа `boolean`
+- Цикл будет по кругу выполнять код, находящийся в `BODY`, пока `BOOLEAN == true`
