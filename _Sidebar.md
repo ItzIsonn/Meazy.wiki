@@ -11,6 +11,7 @@
 - [Функции](https://github.com/ItzIsonn/Meazy/wiki/Функции)
 - [Классы](https://github.com/ItzIsonn/Meazy/wiki/Классы)
   - [Конструкторы](https://github.com/ItzIsonn/Meazy/wiki/Конструкторы)
+- [Уже созданные функции и классы](https://github.com/ItzIsonn/Meazy/wiki/Уже-созданные-функции-и-классы)
 - [Примеры кода](https://github.com/ItzIsonn/Meazy/wiki/Примеры-кода)
 
 ## Ошибки
