@@ -1,4 +1,6 @@
-# Meazy - язык программирования
+Документация переехала [сюда](https://itzisonn.github.io/Meazy/docs/)
+
+<!--# Meazy - язык программирования
 Язык представляет собой совмещение логичности и простоты написания кода
 
 
@@ -10,4 +12,4 @@
 
 ## Полезные ссылки
 - [Репорт ошибок](https://github.com/ItzIsonn/Meazy/issues)
-- [Код](https://github.com/ItzIsonn/Meazy)
+- [Код](https://github.com/ItzIsonn/Meazy)-->
